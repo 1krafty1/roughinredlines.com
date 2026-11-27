@@ -186,6 +186,10 @@
 </script>
 </head>
 <body>
+<!-- Black Friday 2026: shown only until Dec 2 (script below); remove after. -->
+<div class="bf-bar" data-promo-end="2026-12-02T06:00:00Z" hidden>
+  <div class="wrap"><b>Black Friday:</b> Rough-In Pro free on iPad, iPhone &amp; Mac for the first 500. Code <code>BLACKFRIDAY26</code>, through Monday. <a href="#black-friday">Get it&nbsp;→</a></div>
+</div>
 <header class="nav">
   <div class="wrap">
     <a class="brand" href="/" aria-label="Rough-In Redlines home"><img src="/img/logo.svg" width="46" height="46" alt=""><span><b>Rough-In</b> <small>REDLINES</small></span></a>
@@ -428,6 +432,12 @@
       <h2>Every tool free. Pay once when it runs your jobs.</h2>
       <p>Free covers three drawings with nothing held back. Rough-In Pro unlocks unlimited drawings with a single purchase, no subscription. Crew, for teams, is an optional monthly subscription that includes Pro. Wondering if it pays for itself? Try the <a href="/roi.html">savings calculator</a>.</p>
     </div>
+    <div class="bf-card rise" id="black-friday" data-promo-end="2026-12-02T06:00:00Z" hidden>
+      <p class="mono">Black Friday · through Monday, Dec 1</p>
+      <h3>Rough-In Pro free for the first 500 on iPad, iPhone &amp; Mac</h3>
+      <p>Normally $39.99. Install the free app, then redeem code <code>BLACKFRIDAY26</code> in the App Store (tap your picture → <strong>Redeem Gift Card or Code</strong>), or use the button. Pro unlocks right away; once 500 are used, the code stops working.</p>
+      <a class="btn btn-red" href="https://apps.apple.com/redeem?ctx=offercodes&amp;id=6828113217&amp;code=BLACKFRIDAY26" rel="noopener">Redeem BLACKFRIDAY26</a>
+    </div>
     <div class="plans-group">
       <p class="plans-label mono"><i class="dot-live"></i>Windows 10 &amp; 11 · available now</p>
       <div class="plans">
@@ -619,5 +629,9 @@ document.querySelectorAll('.copy-btn').forEach(function (b) {
 </script>
 <!-- Cloudflare Web Analytics: anonymous visit counts, no cookies (see privacy.html "This website") -->
 <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a3a2b34bfd3e4677bcd4d33054e1f1a8"}'></script>
+<script>
+// Black Friday 2026: show the promo only before its end time.
+document.querySelectorAll('[data-promo-end]').forEach(function (el) { if (Date.now() < Date.parse(el.dataset.promoEnd)) el.hidden = false; });
+</script>
 </body>
 </html>

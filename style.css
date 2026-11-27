@@ -669,3 +669,11 @@ picture { display: block; }
 .calc-how strong { color: var(--fg); }
 .calc .btn, .calc-keep .btn { justify-content: center; }
 .calc-card [hidden], .calc [hidden], .btn[hidden], .page-head [hidden] { display: none !important; }
+
+/* Black Friday 2026 (remove after Dec 2) */
+.bf-bar { background: var(--red); color: #fff; font-size: 14px; text-align: center; padding-block: 9px; }
+.bf-bar a { color: #fff; font-weight: 600; text-decoration: underline; }
+.bf-bar code, .bf-card code { font-family: var(--mono); font-weight: 600; }
+.bf-card { max-width: 880px; margin: 0 auto 40px; padding: clamp(20px, 3vw, 32px); border-radius: 20px; background: var(--surface); box-shadow: var(--glow); display: grid; gap: 12px; justify-items: start; }
+.bf-card .mono { color: var(--red-ink); }
+.bf-card code { color: var(--fg); background: var(--chip); padding: 2px 6px; border-radius: 6px; }
