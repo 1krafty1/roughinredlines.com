@@ -676,4 +676,6 @@ picture { display: block; }
 .bf-bar code, .bf-card code { font-family: var(--mono); font-weight: 600; }
 .bf-card { max-width: 880px; margin: 0 auto 40px; padding: clamp(20px, 3vw, 32px); border-radius: 20px; background: var(--surface); box-shadow: var(--glow); display: grid; gap: 12px; justify-items: start; }
 .bf-card .mono { color: var(--red-ink); }
+.bf-opts { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; width: 100%; }
+.bf-opts > div { display: grid; gap: 12px; justify-items: start; align-content: space-between; min-width: 0; }
 .bf-card code { color: var(--fg); background: var(--chip); padding: 2px 6px; border-radius: 6px; }
