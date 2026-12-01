@@ -35,7 +35,10 @@
 (function () {
   // The app picks the scheme with the start of `state` ("preview.<random>"); only these schemes are ever opened.
   // beipreview: BEI Preview (Bergstrom's Teams pilot), installed next to BEI Redline, so it has its own scheme.
-  var schemes = { preview: "roughin-preview", roughin: "roughin", bei: "beiredline", beipreview: "beiredline-preview" };
+  // rrstore: Rough-In Redlines from the Microsoft Store (roughin-store://), so it never takes the website edition's
+  // roughin:// sign-in on a PC that has both. crew: Rough-In Redlines (Crew), the IT-installed business edition.
+  var schemes = { preview: "roughin-preview", roughin: "roughin", bei: "beiredline", beipreview: "beiredline-preview",
+                  rrstore: "roughin-store", crew: "roughin-crew" };
   var q = new URLSearchParams(location.search);
   var state = q.get("state") || "";
   var scheme = schemes[state.split(".")[0]] || schemes.preview;
