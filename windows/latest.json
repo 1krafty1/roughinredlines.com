@@ -1,6 +1,6 @@
 {
-  "version": "2.2.8",
-  "date": "2026-11-14",
+  "version": "2.2.10",
+  "date": "2026-12-02",
   "url": "https://roughinredlines.com/#windows",
-  "notes": "Rough-In Redlines 2.2.8: fixes a line down the left side of printed pages on some office printers, adds a Print as image option, and in Crew lets you delete a document or a drawing set for everyone (Remove offline copy only frees this PC)."
+  "notes": "Rough-In Redlines 2.2.10: Procore — link your Procore projects and add their drawings, and send markups to Procore (search, sort and hide bids in the project list, and choose which Procore account to use). Unlock Pro is shown from the first launch. Also: drawings dropped into a Home folder stay in that folder, single clicks always open, and fixes."
 }
