@@ -1,6 +1,6 @@
 {
-  "version": "2.2.11",
+  "version": "2.2.12",
   "date": "2026-12-03",
   "url": "https://roughinredlines.com/#windows",
-  "notes": "Rough-In Redlines 2.2.11: Procore — all your Procore projects now show, not just the first 100 (companies, projects, drawing areas and drawing sets are read in full), and drawings from Procore download reliably."
+  "notes": "Rough-In Redlines 2.2.12: Procore opens the company where Rough-In is installed when your login has several; Show only a discipline / Show selected only / Show all; pictures and ✎ markups on Home → Procore cards; Share files → From Procore."
 }
