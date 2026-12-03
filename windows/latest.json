@@ -1,6 +1,6 @@
 {
-  "version": "2.2.10",
-  "date": "2026-12-02",
+  "version": "2.2.11",
+  "date": "2026-12-03",
   "url": "https://roughinredlines.com/#windows",
-  "notes": "Rough-In Redlines 2.2.10: Procore — link your Procore projects and add their drawings, and send markups to Procore (search, sort and hide bids in the project list, and choose which Procore account to use). Unlock Pro is shown from the first launch. Also: drawings dropped into a Home folder stay in that folder, single clicks always open, and fixes."
+  "notes": "Rough-In Redlines 2.2.11: Procore — all your Procore projects now show, not just the first 100 (companies, projects, drawing areas and drawing sets are read in full), and drawings from Procore download reliably."
 }
