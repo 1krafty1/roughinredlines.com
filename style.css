@@ -679,3 +679,12 @@ picture { display: block; }
 .bf-opts { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; width: 100%; }
 .bf-opts > div { display: grid; gap: 12px; justify-items: start; align-content: space-between; min-width: 0; }
 .bf-card code { color: var(--fg); background: var(--chip); padding: 2px 6px; border-radius: 6px; }
+
+/* Pro everywhere (pricing): one purchase on up to 3 devices, in three steps. Same card as the promo card. */
+.pe-card { max-width: 980px; margin: clamp(36px, 5vw, 56px) auto 0; padding: clamp(22px, 3vw, 36px); border-radius: 20px; background: var(--surface); box-shadow: var(--glow); }
+.pe-card > .mono { color: var(--red-ink); }
+.pe-card > h3 { font: 750 clamp(24px, 3vw, 32px)/1.15 var(--display); letter-spacing: -0.01em; margin-top: 8px; }
+.pe-card > p:not(.mono) { color: var(--fg-dim); margin-top: 12px; max-width: 46em; }
+.pe-card .steps { margin-top: 40px; }
+.pe-card .steps h3 { font-size: 20px; }
+.pe-card .fine-print { margin-top: 28px; }
