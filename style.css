@@ -688,3 +688,5 @@ picture { display: block; }
 .pe-card .steps { margin-top: 40px; }
 .pe-card .steps h3 { font-size: 20px; }
 .pe-card .fine-print { margin-top: 28px; }
+/* An ended promo stays hidden: the cards' own display would otherwise override the hidden attribute. */
+.bf-bar[hidden], .bf-card[hidden] { display: none !important; }
